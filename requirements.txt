@@ -1,0 +1,6 @@
+# NetGuard uses ONLY the Python standard library (argparse, subprocess,
+# logging, re, pathlib, time) - nothing to install for the tool itself.
+#
+# The line below is only needed if you want to run the test suite.
+# Install with: pip install -r requirements.txt
+pytest>=7.0.0

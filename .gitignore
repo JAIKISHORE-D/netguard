@@ -1,0 +1,21 @@
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Log output produced by the tool at runtime
+arp_alerts.log
+*.log
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+
+# Test cache
+.pytest_cache/
